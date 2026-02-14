@@ -33,12 +33,12 @@ ENV/
 *.sublime-workspace
 
 # Model files
-models/*.pth
-models/*.pt
-models/*.h5
-models/*.pkl
-models/*.onnx
-!models/.gitkeep
+# models/*.pth
+# models/*.pt
+# models/*.h5
+# models/*.pkl
+# models/*.onnx
+# models/.gitkeep
 
 # Dataset
 dataset/
